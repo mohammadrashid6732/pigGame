@@ -1,0 +1,100 @@
+body {
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  height: 100vh;
+  color: #333;
+  background-image: linear-gradient(to top left, #753682 0%, #bf2e34 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.player-continer {
+  display: flex;
+  justify-content: center;
+  width: 700px;
+  height: 400px;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+}
+.player {
+  width: 349px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: palevioletred;
+  opacity: 0.5;
+}
+.current {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-top: 150px;
+  width: 200px;
+  height: 90px;
+  border-radius: 20px;
+  background-color: rgb(209, 22, 100);
+}
+.player--active {
+  background-color: pink;
+  opacity: 1;
+}
+.newgame-btn {
+  position: absolute;
+  top: 15%;
+  opacity: 0.5;
+  padding: 10px 30px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bolder;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+#dice {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  top: 35%;
+  display: none;
+  padding: 10px 30px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bolder;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.roll-btn {
+  position: absolute;
+  bottom: 27%;
+  opacity: 0.5;
+  padding: 10px 30px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bolder;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.hold-btn {
+  position: absolute;
+  bottom: 10%;
+  opacity: 0.5;
+  padding: 10px 30px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bolder;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.number {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.winner {
+  background-color: #4caf50;
+  color: white;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  transform: scale(1.05);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
